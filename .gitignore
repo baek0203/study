@@ -1,0 +1,39 @@
+# Python 가상환경
+.venv/
+venv/
+env/
+
+# Python 캐시
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# 대용량 설치 파일
+Miniconda3*.sh
+*.sh.1
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 모델 체크포인트 (용량 큼)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# 로그
+*.log
+
+# 중첩 git repo (필요시 submodule로 관리)
+AndrejKarpathyLecture/2.building_makemore/makemore/.git
